@@ -1,0 +1,39 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "bobbyboy.no-clip-free",
+	"name": "No Clip Free",
+	"version": "v1.0.0",
+	"developer": "bobbyboy",
+	"description": "Noclip that counts every time you would have died, and never saves the run",
+	"tags": ["gameplay", "cheat"],
+	"settings": {
+		"toggle-key": {
+			"type": "keybind",
+			"name": "Noclip Key",
+			"description": "Turns noclip on or off while you are playing.",
+			"default": "N",
+			"category": "gameplay"
+		},
+		"flash-strength": {
+			"type": "int",
+			"name": "Red Flash Strength",
+			"description": "How strong the red flash is when you would have died. Set to <cy>0</c> to turn the flash off.",
+			"default": 45,
+			"min": 0,
+			"max": 100
+		},
+		"counter-corner": {
+			"type": "string",
+			"name": "Counter Corner",
+			"description": "Which corner of the screen shows the counter.",
+			"default": "Top Left",
+			"one-of": ["Top Left", "Top Right", "Bottom Left", "Bottom Right"]
+		}
+	}
+}
